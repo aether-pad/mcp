@@ -1,0 +1,46 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "module": "NodeNext",
+    "moduleResolution": "NodeNext",
+    "lib": [
+      "ES2022",
+      "DOM"
+    ],
+    "strict": true,
+    "noUncheckedIndexedAccess": true,
+    "esModuleInterop": true,
+    "skipLibCheck": true,
+    "sourceMap": true,
+    "outDir": "dist",
+    "rootDir": ".",
+    "types": [
+      "node"
+    ]
+  },
+  "include": [
+    "index.ts",
+    "chains.ts",
+    "shared/**/*.ts",
+    "elysium/**/*.ts",
+    "bsc/**/*.ts",
+    "hyperevm/**/*.ts",
+    "solana/**/*.ts",
+    "base/**/*.ts",
+    "ethereum/**/*.ts",
+    "robinhood/**/*.ts",
+    "arbitrum/**/*.ts",
+    "avalanche/**/*.ts",
+    "arc/**/*.ts",
+    "monad/**/*.ts",
+    "xlayer/**/*.ts",
+    "stable/**/*.ts",
+    "megaeth/**/*.ts",
+    "tron/**/*.ts",
+    "test/**/*.ts"
+  ],
+  "exclude": [
+    "node_modules",
+    "dist"
+  ]
+}
